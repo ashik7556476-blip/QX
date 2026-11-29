@@ -8,3 +8,4 @@ dnspython
 flask
 gunicorn
 requests
+git+https://github.com /cleitonleone/pyquotex.git
