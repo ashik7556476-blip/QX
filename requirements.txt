@@ -1,0 +1,13 @@
+python-dotenv
+pyrofork
+pyromod
+tgcrypto
+motor
+colorama
+git+https://github.com/cleitonleonel/pyquotex.git
+dnspython
+flask
+gunicorn
+requests
+playwright
+curl_cffi
