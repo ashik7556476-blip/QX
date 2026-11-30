@@ -2129,7 +2129,6 @@ async def run_trading_loop_for_account(user_id: int, account_doc_id: str):
              except Exception as cleanup_error:
                  logger.error(f"[Trading Task {account_doc_id}]: Error during cleanup: {cleanup_error}", exc_info=True)
              finally:
-                 break # Exit the while loop
         except ConnectionError as ce: # Catch connection errors from get_quotex_client or within loop
              logger.error(f"[Trading Task {account_doc_id}]: ConnectionError encountered: {ce}. Pausing for 60s.")
              await disconnect_quotex_client(account_doc_id) # Ensure cleanup on error
