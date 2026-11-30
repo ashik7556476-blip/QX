@@ -8,4 +8,3 @@ dnspython
 flask
 gunicorn
 requests
-pyquotex
